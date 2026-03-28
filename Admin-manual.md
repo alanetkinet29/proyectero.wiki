@@ -16,3 +16,5 @@ If everything went ok, you should have a route in your user space to a _**.../py
 * Open the "Browse" dialog to upload the file, select the downloaded .zip file and accept to upload the app to the py4web environment
 
 _Note: the caveat of this approach is that the app implements a SQLite database by default, for standalone applications and development purposes._
+
+From then on, you should have a working copy of Proyectero available at https://_site's URL_/proyectero
