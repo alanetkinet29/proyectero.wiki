@@ -28,3 +28,11 @@ To work with a database connection other than default's SQLite database, you hav
 * Port reserved for the database connection
 * If user authentication required, username and password
 * Other stuff for particular cases (token, options)
+
+## About access control and production deployment
+
+By default, py4web sets the application working mode as production. This means that email verification on registration is set. If the system has no email sending service available, users will not be able to receive the authentication token, as the server posts the notifications at the logging output, given that there is no working mail server. To solve this issue, there are two options:
+* Disable mail verification. This is done by changing the VERIFY_EMAIL option to False in settings.py
+* Configure an actual smtp server by changing the values for "email settings" in the same file
+
+In order to restrict registration in case a mail verification is not possible, settings.py implements a REQUIRES_APPROVAL option. When set to True, user registration can be supervised by adding accounts from the py4web environment _dashboard application. The _dashboard app allows to check user approval at the db connection auth_user table.
