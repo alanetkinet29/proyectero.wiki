@@ -18,3 +18,13 @@ If everything went ok, you should have a route in your user space to a _**.../py
 _Note: the caveat of this approach is that the app implements a SQLite database by default, for standalone applications and development purposes._
 
 From then on, you should have a working copy of Proyectero available at https://_site's URL_/proyectero
+
+## Connecting your proyectero application to a database engine in production
+
+To work with a database connection other than default's SQLite database, you have to change the settings.py file at apps/proyectero folder. G to the line with the DB_URI = ... option and change with the proper database connection string, as documented in [this py4web doc](https://www.py4web.com/_documentation/static/en/chapter-07.html#connection-strings-the-uri-parameter); you should have this information to properly connect to your system deployment:
+
+* Which database engine is implemented (MySQL, PostgreSQL)
+* Database service location (URL)
+* Port reserved for the database connection
+* If user authentication required, username and password
+* Other stuff for particular cases (token, options)
