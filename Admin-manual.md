@@ -21,7 +21,7 @@ From then on, you should have a working copy of Proyectero available at https://
 
 ## Connecting your proyectero application to a database engine in production
 
-To work with a database connection other than default's SQLite database, you have to change the settings.py file at apps/proyectero folder. G to the line with the DB_URI = ... option and change with the proper database connection string, as documented in [this py4web doc](https://www.py4web.com/_documentation/static/en/chapter-07.html#connection-strings-the-uri-parameter); you should have this information to properly connect to your system deployment:
+To work with a database connection other than default's SQLite database, you have to change the settings.py file at apps/proyectero folder. Go to the line with the DB_URI = ... option and change with the proper database connection string, as documented in [this py4web doc](https://www.py4web.com/_documentation/static/en/chapter-07.html#connection-strings-the-uri-parameter); you should have this information to properly connect to your system deployment:
 
 * Which database engine is implemented (MySQL, PostgreSQL)
 * Database service location (URL)
