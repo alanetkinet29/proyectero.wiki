@@ -32,11 +32,17 @@ Is a simple list of projects associated with your user account. In the top of th
 
 In this section the app places core information of the active project, such as users, budget, start time, status, progress, and so on.
 
+### User actions sub-panel
+
+This section shows available actions for the user and the active project. It is divided in admin and team actions, given that some actions on the project are reserved to administrative users.
+
 ## Managing projects
 
 A project is the core object of the application. Proyectero supports the common object operations as create, edit and remove
 
 ### Creating a project
+### Selecting a project as active
+### Editing and/or removing a project
 ### Adding and removing project administrators
 ### Adding and removing project team members
 ## A project's structure from the proyectero point of view
