@@ -20,7 +20,22 @@ If this feature is active in the app configuration, new users must wait for admi
 
 If you completed the registration process and have a verified mail and admin approval (in case the apps deployment implements them), you can click the log-in button at the top-right authentication menu. You'll be redirected to the log-in form; when you submit your credentials and they are OK, the app will redirect to the landing page with the user dashboard.
 
+## A general view of the user dashboard
+
+The user dashboard is placed at the landing page workspace, available for logged-in users. It is divided in three sub-panels, from left to right: Project list sub-panel, Project information sub-panel and User actions sub-panel.
+
+### Project list sub-panel
+
+Is a simple list of projects associated with your user account. In the top of the list are those projects you were added as administrator, in the middle, a list projects your user is assigned to as team member. Finally, there is a "New" section, with a link to the project creation action.
+
+### Project information sub-panel
+
+In this section the app places core information of the active project, such as users, budget, start time, status, progress, and so on.
+
 ## Managing projects
+
+A project is the core object of the application. Proyectero supports the common object operations as create, edit and remove
+
 ### Creating a project
 ### Adding and removing project administrators
 ### Adding and removing project team members
