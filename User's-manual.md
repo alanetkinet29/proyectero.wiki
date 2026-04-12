@@ -24,6 +24,8 @@ If you completed the registration process and have a verified mail and admin app
 
 The user dashboard is placed at the landing page workspace, available for logged-in users. It is divided in three sub-panels, from left to right: Project list sub-panel, Project information sub-panel and User actions sub-panel.
 
+Note: in order to have access to all the dashboard information, you need an active project; this is done by clicking in one project from the left sub-panel list. Project selection remains as long as the browser session is not closed or a new project is clicked.
+
 ### Project list sub-panel
 
 Is a simple list of projects associated with your user account. In the top of the list are those projects you were added as administrator, in the middle, a list projects your user is assigned to as team member. Finally, there is a "New" section, with a link to the project creation action.
