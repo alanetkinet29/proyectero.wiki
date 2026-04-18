@@ -67,5 +67,11 @@ The same procedure used for adding or removing admins, but clicking at _Add team
 Any kind of project life-cicle could be wrapped by phases and stages. You can adapt your project planning stage structure to the way Proyectero stores planning entities. The main entity of Proyectero is the _project_, to which belongs a set of at least one _phase_. Following are _stages_, which in turn must belong to a phase, in a tree structure. At the deepest level of the tree are _tasks_, which must belong to a stage. This means that you need at least one phase and one stage to define your first project task. Wheter your project has a waterfall life-cyle model or another approach (even Agile), you'll need to map your planning structure to the application entity model as defined before to manage the project schedule.
 
 ### Phases
+
+A _phase _is a child from a set of children of a project. It is, in turn, parent of a set of one or more stages. You can manage CRUD operations on phases by clicking on phases link at the right panel of the dashboard.
+The grid for phases is an interactive table that lets you create, view, modify and delete these objects from the selected project. It has a search widget also that we'll cover later, which is the same for many project entities.
+
+To add a phase to the project, click the _+Create_ button at the top of the grid; it will open a create form to provide general information about the phase, like name, a tag and a text box for a long description. Click on Submit to accept changes.
+
 ### Stages
 ### Tasks
