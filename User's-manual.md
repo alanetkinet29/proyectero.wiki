@@ -28,7 +28,7 @@ Note: in order to have access to all the dashboard information, you need an acti
 
 ### Project list sub-panel
 
-Is a simple list of projects associated with your user account. In the top of the list are those projects you were added as administrator, in the middle, a list projects your user is assigned to as team member. Finally, there is a "New" section, with a link to the project creation action.
+Is a simple list of projects associated with your user account. In the top of the list are those projects you were added as administrator, in the middle, a list projects your user is assigned to as team member. Finally, there is a _New_ section, with a link to the project creation action.
 
 ### Project information sub-panel
 
@@ -43,8 +43,17 @@ This section shows available actions for the user and the active project. It is 
 A project is the core object of the application. Proyectero supports the common object operations as create, edit and remove
 
 ### Creating a project
+
+You create a project by clicking in dashboard's left panel, at the _New_ section, on the _New project_ link. It will open a creation form tu put general project information such as name, organization and description. When you accept the form with _Submit_, a new project is created and assigned to you with admin privileges.
+
 ### Selecting a project as active
+
+Before you start to work with project planning, you must select a project as active. This is done by clicking on any project that is listed in the application dashboard. Once you clicked a project, it will be set as the active project for your user session. You can change to any listed project by just clicking an item in the projects list. You will be prompted about the change. Any actions you select at application level will affect the active project in the user session.
+
 ### Editing and/or removing a project
+
+Project edition is done by opening the project edit form at the dashboard. If you click the _Project edit_ link at the right panel, it will open an edit form. Project removal is done in the same form, clicking the _check to delete_ checkbox at the bottom of the form, and pressing the _Submit_ button.
+
 ### Adding and removing project administrators
 ### Adding and removing project team members
 ## A project's structure from the proyectero point of view
