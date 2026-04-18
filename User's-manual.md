@@ -82,3 +82,7 @@ When you create or modify a stage, you must also select a phase from the drop-do
 
 ### Tasks
 
+_Tasks _the other core feature of Proyectero; they are used to draw diagrams and make estimations, and also can be linked together to have a control of task precedence and draw task paths.
+The management of tasks is done the same as with phases and stages. They also have a task grid you can access from the dashboard, with the Tasks link.
+
+
