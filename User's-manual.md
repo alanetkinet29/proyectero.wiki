@@ -63,6 +63,9 @@ By default, only the user that created the project is set as administrative. To 
 The same procedure used for adding or removing admins, but clicking at _Add team_ and _Remove team_.
 
 ## A project's structure from the proyectero point of view
+
+Any kind of project life-cicle could be wrapped by phases and stages. You can adapt your project planning stage structure to the way Proyectero stores planning entities. The main entity of Proyectero is the _project_, to which belongs a set of at least one _phase_. Following are _stages_, which in turn must belong to a phase, in a tree structure. At the deepest level of the tree are _tasks_, which must belong to a stage. This means that you need at least one phase and one stage to define your first project task. Wheter your project has a waterfall life-cyle model or another approach (even Agile), you'll need to map your planning structure to the application entity model as defined before to manage the project schedule.
+
 ### Phases
 ### Stages
 ### Tasks
