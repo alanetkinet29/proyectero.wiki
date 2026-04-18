@@ -68,10 +68,12 @@ Any kind of project life-cicle could be wrapped by phases and stages. You can ad
 
 ### Phases
 
-A _phase _is a child from a set of children of a project. It is, in turn, parent of a set of one or more stages. You can manage CRUD operations on phases by clicking on phases link at the right panel of the dashboard.
+A _phase_ is a child from a set of children of a project. It is, in turn, parent of a set of one or more stages. You can manage CRUD operations on phases by clicking on phases link at the right panel of the dashboard.
 The grid for phases is an interactive table that lets you create, view, modify and delete these objects from the selected project. It has a search widget also that we'll cover later, which is the same for many project entities.
 
 To add a phase to the project, click the _+Create_ button at the top of the grid; it will open a create form to provide general information about the phase, like name, a tag and a text box for a long description. Click on Submit to accept changes.
+The phases grid also provides edit and delete forms which are accesible at each phase row. By accepting each form the changes will be persistent.
+
 
 ### Stages
 ### Tasks
