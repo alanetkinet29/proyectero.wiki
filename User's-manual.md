@@ -60,7 +60,7 @@ By default, only the user that created the project is set as administrative. To 
 
 ### Adding and removing project team members
 
-The same procedure used for adding or removing admins, but clicking at _Add team_ and _Remove team_. This is an important action since, if you don't add team members to your projects, you'll not be able to assign tasks to at least one member, and as of now, task assignment is mandatory.
+The same procedure used for adding or removing admins, but clicking at _Add team_ and _Remove team_. This is an important action, because if you don't add team members to your projects, you'll not be able to assign tasks to at least one member, and as of now, task assignment is mandatory.
 
 ## A project's structure from the proyectero point of view
 
