@@ -55,7 +55,13 @@ Before you start to work with project planning, you must select a project as act
 Project edition is done by opening the project edit form at the dashboard. If you click the _Project edit_ link at the right panel, it will open an edit form. Project removal is done in the same form, clicking the _check to delete_ checkbox at the bottom of the form, and pressing the _Submit_ button.
 
 ### Adding and removing project administrators
+
+By default, only the user that created the project is set as administrative. To add more admins, you must fill a form, which you can access by clicking in the Add administrators link at the right panel, from the menu section reserved for administrators (only available for admins). To add admins, type a list of their emails separated by ";" and click on _Submit_. You'll be prompted about the number of admins added. The admin removal uses the same mechanism (a list of emails), and is available clicking on _Remove admins_ at the same menu.
+
 ### Adding and removing project team members
+
+The same procedure used for adding or removing admins, but clicking at _Add team_ and _Remove team_.
+
 ## A project's structure from the proyectero point of view
 ### Phases
 ### Stages
