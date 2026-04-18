@@ -91,4 +91,29 @@ A task is composed of a series of attributes, like name, label and description; 
 <about "reporting" tasks>
 <about filtering results of grids><with an example for filtering tasks by state>
 
-# Wideband-delphi
+## The kanban board
+
+## The project log
+
+### Adding entries to the log
+
+### Watching the log
+
+### Filtering logs
+
+## Linking tasks together
+
+### The links grid
+
+## Wideband-delphi
+
+### The wideband-delphi panel
+### Starting a wideband-delphi session for a task
+### Following a session as team assigned to the task
+### Estimation round of a task
+
+## Drawing diagrams
+
+### Gantt
+### CPM
+### S-curve
