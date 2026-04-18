@@ -85,4 +85,6 @@ When you create or modify a stage, you must also select a phase from the drop-do
 _Tasks_ the other core feature of Proyectero; they are used to draw diagrams and make estimations, and also can be linked together to have a control of task precedence and draw task paths.
 The management of tasks is done the same as with phases and stages. They also have a task grid you can access from the dashboard, with the Tasks link.
 
+A task is composed of a series of attributes, like name, label and description; also, it specifies start-time, status, and end-time. Other attributes are a list of team members assigned to it (mandatory). You must select at least one member assigned to the task to create or modify it. The task form also provides a way of specifying the task estimated duration in different time units, like days and hours. If you don't load the minimum values needed to specify a task, the form will return a set of validation error messages.
+
 
