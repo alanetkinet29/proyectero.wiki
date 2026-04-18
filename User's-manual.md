@@ -74,6 +74,11 @@ The grid for phases is an interactive table that lets you create, view, modify a
 To add a phase to the project, click the _+Create_ button at the top of the grid; it will open a create form to provide general information about the phase, like name, a tag and a text box for a long description. Click on Submit to accept changes.
 The phases grid also provides edit and delete forms which are accesible at each phase row. By accepting each form the changes will be persistent.
 
-
 ### Stages
+
+Stages belong to phases and are the containers for our tasks. The stage management is similar to phases, in the sense that user interface provides the same features: you can add, view, modify and remove any stage that belongs to the active project. Link to the Stages grid is also at the right panel of the dashboard.
+
+When you create or modify a stage, you must also select a phase from the drop-down widget at the form, otherwise the form will not validate.
+
 ### Tasks
+
