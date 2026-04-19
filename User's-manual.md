@@ -80,15 +80,23 @@ Stages belong to phases and are the containers for our tasks. The stage manageme
 
 When you create or modify a stage, you must also select a phase from the drop-down widget at the form, otherwise the form will not validate.
 
-### Tasks
+## Tasks
 
 _Tasks_ the other core feature of Proyectero; they are used to draw diagrams and make estimations, and also can be linked together to have a control of task precedence and draw task paths.
 The management of tasks is done the same as with phases and stages. They also have a task grid you can access from the dashboard, with the Tasks link.
 
+### Creating a task
+
 A task is composed of a series of attributes, like name, label and description; also, it specifies start-time, status, and end-time. Other attributes are a list of team members assigned to it (mandatory). You must select at least one member assigned to the task to create or modify it. The task form also provides a way of specifying the task estimated duration in different time units, like days and hours. If you don't load the minimum values needed to specify a task, the form will return a set of validation error messages.
 
+### Task details, edition and removal
+
 <about viewing, editing and/or removing tasks>
+
+### Reporting task status
 <about "reporting" tasks>
+
+### Search and filter tasks
 <about filtering results of grids><with an example for filtering tasks by state>
 
 ## The kanban board
@@ -111,6 +119,8 @@ A task is composed of a series of attributes, like name, label and description; 
 ### Starting a wideband-delphi session for a task
 ### Following a session as team assigned to the task
 ### Estimation round of a task
+
+## Budget
 
 ## Drawing diagrams
 
