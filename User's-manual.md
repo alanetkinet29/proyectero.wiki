@@ -137,15 +137,20 @@ Or you could look for an entry with a given title:
 
 ## Linking tasks together
 
-You might want to link tasks to each other, since that can give you information about the project structure, which one depends on other tasks and so forth. For example, this can be useful at the time of producing charts. To achieve this, there is a _Link tasks_ feature that you can access by clicking at the link with the same name at the right panel, in the Team actions section.
-
-The Link task feature is another grid tool. You'll see a table with all links that were created for the active project. To link two tasks, first go to the _Add link_ action at the top of the table. In the form, you must select both the parent and child tasks from the drop-down menus. If you choose a self-reference or try to re-link two tasks that are linked already, you'll get a validation error. To mantain the task links, you can use the grid panel to delete or ask for link details.
+You might want to link tasks to each other, since that can give you information about the project structure, which one depends on other tasks and so forth. For example, this can be useful at the time of producing charts. To achieve this, there is a _Link tasks_ feature that you can access by clicking at the link with the same name at the right panel, in the Team actions section. _See The links grid_ to learn how adding links is done in Proyectero.
 
 ### The links grid
 
+The Link task feature is another grid tool. You'll see a table with all links that were created for the active project. To link two tasks, first go to the _Add link_ action at the top of the table. In the form, you must select both the parent and child tasks from the drop-down menus. If you choose a self-reference or try to re-link two tasks that are linked already, you'll get a validation error. To maintain the task links, you can use the grid panel to delete or ask for link details.
+
 ## Wideband-delphi
 
+Wideband-delphi is a multi-round based technique that allows to estimate project tasks with help of a group of experts. This method can be applied to your project to estimate tasks trough a special panel.
+
 ### The wideband-delphi panel
+
+The wideband-delphi panel allows project admins to start estimation sessions and team members assigned to the estimation process to fill progressively each estimation for the different rounds. It also allows to follow the status of the process.
+
 ### Starting a wideband-delphi session for a task
 ### Following a session as team assigned to the task
 ### Estimation round of a task
