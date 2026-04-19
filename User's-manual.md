@@ -91,15 +91,27 @@ A task is composed of a series of attributes, like name, label and description; 
 
 ### Task details, edition and removal
 
-<about viewing, editing and/or removing tasks>
+In the same fashion as with other project elements like phases or stages, tasks can be retrieved for details, and also edited or removed. All this can be made at the tasks grid, the +New button at the top of the grid allows to add a task, the details, edit and delete buttons are placed at the right of each task row at the grid.
 
 ### Reporting task status
-<about "reporting" tasks>
+
+Each row at the tasks grid shows a _Report_ link that opens a form to submit advance on the selected task. An advance report can be just information on the progress but also it is possible to change the task status in case the task is done. This report will be stored as a new entry at the project log that we'll discuss later.
 
 ### Search and filter tasks
-<about filtering results of grids><with an example for filtering tasks by state>
 
-## The kanban board
+All object grids implement a search tool which is placed at the top of the table. This can be used to search or filter any group of tasks for a given criteria. For example, if you want to filter only tasks with status done, you must enter the following at the search box:
+
+`status==done`
+
+The search syntax also supports multiple criteria with logical operators, for example:
+
+`status==done or status==in_progress`
+
+Note: current search implementation covers a few cases, because it uses default framework configuration, not the extended features.
+
+## The Kanban board
+
+There is a Kanban board for each project that any member can access by clicking on Kanban board at the right panel of the dashboard, at the Team members section. Each stage has its own board, so you'll be asked to specify one. Once you select the board, it is displayed. There's nothing new in a Proyectero Kanban board, currently, it only allows to check the state of the tasks for the stage; a task state in the kanban board can be one of _to do_, _in progress_ and _done_. Task status is changed at the tasks grid, as seen previously.
 
 ## The project log
 
@@ -127,3 +139,6 @@ A task is composed of a series of attributes, like name, label and description; 
 ### Gantt
 ### CPM
 ### S-curve
+
+## On Role-based access control
+<about py4web admin, project admins and project team members>
