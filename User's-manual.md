@@ -115,13 +115,31 @@ There is a Kanban board for each project that any member can access by clicking 
 
 ## The project log
 
+You can manage your project log entries with this tool that you can access at the right panel, in the Team members actions section. The log tool in nothing but another grid of records in which you can search, add, edit, remove and view each entries of the log.
+
 ### Adding entries to the log
+
+A log's entry has title, body, an automatically date and time set; you can link the log to a given task, with a drop down menu; you can use tags to identify the entry, that you can use later to classify them.
 
 ### Watching the log
 
+To watch a particular log entry, use the _Details_ button at the right of the log grid.
+
 ### Filtering logs
 
+The log grid supports searches in the same fashion as discussed in the tasks section. For, example, if you want to retrieve only log entries with a "finished" tag, you could do:
+
+`tags==finished`
+
+Or you could look for an entry with a given title:
+
+`title=="Issues with front-end compatibility"`
+
 ## Linking tasks together
+
+You might want to link tasks to each other, since that can give you information about the project structure, which one depends on other tasks and so forth. For example, this can be useful at the time of producing charts. To achieve this, there is a _Link tasks_ feature that you can access by clicking at the link with the same name at the right panel, in the Team actions section.
+
+The Link task feature is another grid tool. You'll see a table with all links that were created for the active project. To link two tasks, first go to the _Add link_ action at the top of the table. In the form, you must select both the parent and child tasks from the drop-down menus. If you choose a self-reference or try to re-link two tasks that are linked already, you'll get a validation error. To mantain the task links, you can use the grid panel to delete or ask for link details.
 
 ### The links grid
 
