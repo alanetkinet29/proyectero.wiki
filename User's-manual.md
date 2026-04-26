@@ -204,3 +204,5 @@ There are two kinds of roles from an operational user point-of-view:
 Admins: these users have total control of a project contents. The role allows to add and remove other users from the project, add, modify or remove any entity that can be controlled trough the dashboard like budget, tasks, delphi sessions, and so forth.
 
 Team: these users have access to only a subset of actions which are specified at the design level to be performed by project team members. Some of them are: update the status of a task, check the task list and task details, check the Wideband-delphi sessions list and fill estimation forms, generate diagrams, and others.
+
+From the sysadmin point-of-view, app administration can be performed trough the py4web dashboard app; this is detailed at the Admin manual
