@@ -149,11 +149,25 @@ Wideband-delphi is a multi-round based technique that allows to estimate project
 
 ### The wideband-delphi panel
 
-The wideband-delphi panel allows project admins to start estimation sessions and team members assigned to the estimation process to fill progressively each estimation for the different rounds. It also allows to follow the status of the process.
+The wideband-delphi panel allows project admins to start estimation sessions and team members assigned to the estimation process to fill progressively each estimation for the different rounds. It also allows to follow the status of the process. To access the Wideband-delphi panel, you can click on _Wideband-delphi_ at the team members actions of the right panel at the dashboard. Both team and admins can access the view from the same link.
 
 ### Starting a wideband-delphi session for a task
+
+As admin, you can start a _delphi session_ for a given task; from the wideband-delphi panel, click on _start_ for the selected task to start. It will open a delphi session form where you must provide information on the way the session will be performed; it involves setting some values as for example:
+
+* specify a list of team members that will participate
+* number of _"rounds"_ that the delphi session will have (consecutive estimations)
+* days, hours and minutes that will take each round (round deadlines)
+
+When you submit the delphi configuration form, the session for the task will stay open until all round deadlines are reached. Also, the delphi panel will show two tables, one for tasks without delphi sessions, other for tasks with delphi sessions open or finished.
+
 ### Following a session as team assigned to the task
+
+When you enter the Wideband-delphi panel, you'll see the table that stores a list delphi sessions to which you were assigned. The task row shows how many rounds the session have and the current round. If you refresh the page, time for the session will be updated. After filling an estimation round form (next section), when you update the panel, you may find a new round to complete available, until the session-wide deadline is reached.
+
 ### Estimation round of a task
+
+In the column that informs the status of the round, if the value is _False_, you can click on it to open a form to submit the estimation. Once you submit an estimation for the task at the current round, you'll return to the delphi panel, where you can follow the session status.
 
 ## Budget
 
