@@ -169,6 +169,14 @@ When you enter the Wideband-delphi panel, you'll see the table that stores a lis
 
 In the column that informs the status of the round, if the value is _False_, you can click on it to open a form to submit the estimation. Once you submit an estimation for the task at the current round, you'll return to the delphi panel, where you can follow the session status.
 
+### Processing delphi estimations
+
+New Wideband-delphi sessions must be calculated once they are completed to provide a total estimation for each task. For this, the Wideband-delphi panel has a link _Update project estimations_ that will apply new delphi estimations to the project tasks.
+
+### Estimations grid
+
+For admins, the Wideband-delphi panel has a action called _Estimations grid_ which will open a list all estimations added by the team. The list shows information on the task name, round the estimation belongs to, and the estimation values. Also, it provides a search box similar to other views discussed before.
+
 ## Budget
 
 ## Drawing diagrams
