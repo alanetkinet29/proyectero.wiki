@@ -36,3 +36,7 @@ By default, py4web sets the application working mode as production. This means t
 * Configure an actual smtp server by changing the values for "email settings" in the same file
 
 In order to restrict registration in case a mail verification is not possible, settings.py implements a REQUIRES_APPROVAL option. When set to True, user registration can be supervised by adding accounts from the py4web environment _dashboard application. The _dashboard app allows to check user approval at the db connection auth_user table.
+
+## Application configuration and database maintainance
+
+Since Projectero is a py4web application. You can perform app and db maintainance from the deployed py4web environment; the dashboard should be accesible at `http://<site's location>/_dashboard`. The py4web dashboard comes with an online file editor. For example, if you need to change settings.py for a new db connection URI
