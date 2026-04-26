@@ -41,4 +41,4 @@ In order to restrict registration in case a mail verification is not possible, s
 
 Since Projectero is a py4web application. You can perform app and db maintainance from the deployed py4web environment; the dashboard should be accesible at `http://<site's location>/_dashboard`. The py4web dashboard comes with an online file editor you could use in case you need to change values at settings.py or other similar tasks.
 For the database administration, the dashboard provides an easy to use grid for making CRUD and record search operations.
-The py4web dashboard is explained at [the py4web documentation](https://www.py4web.com/_documentation/static/en/chapter-04.html)
+The py4web dashboard is explained at the [py4web documentation](https://www.py4web.com/_documentation/static/en/chapter-04.html)
