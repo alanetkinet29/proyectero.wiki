@@ -12,7 +12,7 @@ If everything went ok, you should have a route in your user space to a _**.../py
 
 * Download the py4web.app.proyectero.zip file from the last Proyectero release at [project's releases](https://github.com/alanetkinet29/proyectero/releases)
 * Open the py4web _dashboard app in your browser: the _dashboard application is covered in [this page](https://www.py4web.com/_documentation/static/en/chapter-04.html)
-* Choose to upload an app as shown in [this page](https://www.py4web.com/_documentation/static/en/chapter-05.html#copying-the-scaffold-app) and select the py4web.app.proyectero.zip file in your system. Make shure you fill the first field with the project name ("proyectero"), unless you want to change the string of the entry point for accessing the application; also, you must choose the "New app" and "Upload" options in the popup form
+* Choose to upload an app as shown in [this page](https://www.py4web.com/_documentation/static/en/chapter-05.html#copying-the-scaffold-app) and select the py4web.app.proyectero.zip file in your system. Make sure you fill the first field with the project name ("proyectero"), unless you want to change the string of the entry point for accessing the application; also, you must choose the "New app" and "Upload" options in the popup form
 * Open the "Browse" dialog to upload the file, select the downloaded .zip file and accept to upload the app to the py4web environment
 
 _Note: the caveat of this approach is that the app implements a SQLite database by default, for standalone applications and development purposes._
